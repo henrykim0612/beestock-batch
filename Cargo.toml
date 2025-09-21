@@ -1,0 +1,50 @@
+[package]
+name = "beestock-s"
+authors = ["Henry Kim <hyeongjong90@gmail.com>"]
+license = "Copyright HoneybeeSoft All Rights Reserved"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+tokio-postgres = { version = "0", features = ["runtime", "array-impls", "with-serde_json-1"] }
+deadpool-postgres = "0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+clokwerk = "0"
+lazy_static = "1"
+lettre = "0"
+dotenv = "0"
+anyhow = "1"
+thiserror = "1"
+#log = { version = "0.4.17", features = ["max_level_info", "release_max_level_info"] }
+log = "0"
+fern = "0"
+chrono = "0"
+futures = { version = "0", features = ["thread-pool"] }
+rand = "0"
+uuid = { version = "1", features = [
+    "v4",
+    "fast-rng", # Use a faster (but still sufficiently random) RNG
+    "macro-diagnostics", # Enable better diagnostics for compile-time UUIDs
+] }
+rust_decimal = "1"
+rust_decimal_macros = "1"
+csv = "1"
+bytes = { version = "1", features = ["serde"] }
+bevy_reflect = "0"
+quick-xml = "0"
+regex = "1"
+calamine = "0"
+google-sheets4 = "*"
+reqwest = "0"
+aws-config = "1"
+aws-sdk-sesv2 = "1"
+
+
+
+
+
+
